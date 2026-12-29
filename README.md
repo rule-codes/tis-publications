@@ -1,10 +1,12 @@
 # tis-publications
 
+Not affiliated with, endorsed by or certified by the TIS Committee.
+
 Shared root namespace for the Tool Interface Standard Committee's documents.
 
 Class: standard.
 
-Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
 
 ## Install
 
